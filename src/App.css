@@ -1,0 +1,185 @@
+/* black & white layout only */
+
+.app {
+  box-sizing: border-box;
+  max-width: 52rem;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 1.5rem 1rem 2rem;
+  background: #fff;
+  color: #000;
+}
+
+.app-header {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #000;
+}
+
+.app-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.app-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.search-field {
+  flex: 1 1 14rem;
+}
+
+.field-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+}
+
+.input:disabled {
+  background: #eee;
+  color: #666;
+  border-color: #666;
+}
+
+.input:focus {
+  outline: 2px solid #000;
+  outline-offset: 1px;
+}
+
+.select {
+  min-width: 12rem;
+  cursor: pointer;
+}
+
+.meta-bar {
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ccc;
+  color: #333;
+}
+
+.meta-strong {
+  color: #000;
+  font-weight: 600;
+}
+
+.meta-muted {
+  color: #444;
+}
+
+.empty {
+  text-align: left;
+  padding: 1rem 0;
+  color: #333;
+  margin: 0;
+}
+
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-card {
+  padding: 1rem 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.post-meta {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.35rem;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+.post-id {
+  font-weight: 600;
+  color: #000;
+}
+
+.post-user {
+  border: 1px solid #000;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.75rem;
+}
+
+.post-title {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+}
+
+.post-body {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #222;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.5rem 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #000;
+  font-size: 0.875rem;
+}
+
+.page-btn {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.875rem;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-indicator {
+  color: #333;
+  padding: 0 0.25rem;
+}
+
+.page-indicator strong {
+  color: #000;
+}
